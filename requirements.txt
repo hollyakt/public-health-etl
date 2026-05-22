@@ -1,0 +1,8 @@
+requests>=2.31
+pandas>=2.0
+plotly>=5.18
+matplotlib>=3.7
+streamlit>=1.30
+jupyter>=1.0
+# Optional, only for running dags/ locally (not required to load the DAG file):
+# apache-airflow>=2.7
